@@ -23,7 +23,7 @@ Finally, add a `main` method in **Exam** that creates one exam with at least thr
 - `Exam.java` — contains both classes (`Task`, `Exam`) in one file for easier showcasing.
 
 ## Run
-Requires **JDK 11+**.
+Requires **JDK 8+**.
 
 ```bash
 javac Exam.java
@@ -36,7 +36,7 @@ You can change the sample data without modifying the class design:
 1. **Tasks** — edit the three `new Task(...)` calls in `main` to change the text, points, author, or difficulty.  
 2. **Exam duration** — change `exam.setDurationMinutes(90);` to any non-negative number (or remove the call).  
 3. **Filter rule** — in `printHarderTasks()`, adjust the condition `task.getDifficulty() >= 2` if you want a different threshold.  
-4. **Validation policy** — in the `Task` constructor, tweak how invalid difficulty is handled (it currently logs a message; you could set a default or throw an exception).
+4. **Validation policy** — in the `Task` constructor, tweak how invalid difficulty is handled (it currently logs a message and sets the difficulty to 1 as a default; you could change the default or throw an exception instead).
 
 ## What it demonstrates
 - Encapsulation (private fields + getters/setters)  
