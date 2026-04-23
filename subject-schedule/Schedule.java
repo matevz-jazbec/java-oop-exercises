@@ -31,7 +31,7 @@ class Subject {
     }
 
     // Getter for mandatory status.
-    public boolean getIsMandatory() {
+    public boolean isMandatory() {
         return isMandatory;
     }
 
@@ -45,7 +45,7 @@ class Subject {
         System.out.println("Subject name: " + subjectName);
         System.out.println("Lecturer name: " + lecturerName);
         System.out.println("Credit points: " + creditPoints);
-        System.out.println("Mandatory subject: " + (isMandatory ? "Yes" : "No"));
+        System.out.println("Mandatory subject: " + (isMandatory() ? "Yes" : "No"));
     }
 }
 

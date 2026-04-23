@@ -14,12 +14,11 @@ class Task {
         this.pointsEarned = pointsEarned;
         this.pointsPossible = pointsPossible;
         this.author = author;
-        this.difficulty = difficulty;
-
-        // Validate that difficulty is between 1 and 3
         if (difficulty < 1 || difficulty > 3) {
-            System.out.println("Error: Difficulty must be between 1 and 3.");
-            // Optional: this.difficulty = 1; // Set a default value
+            System.out.println("Error: Difficulty must be between 1 and 3. Setting to 1.");
+            this.difficulty = 1;
+        } else {
+            this.difficulty = difficulty;
         }
     }
 
@@ -83,9 +82,10 @@ class Exam {
     public void printHarderTasks() {
         System.out.println("Tasks with difficulty at least 2:");
         for (Task task : tasks) {
-            if (task.getDifficulty() >= 2)
+            if (task.getDifficulty() >= 2) {
                 task.printDetails();
-            System.out.println(); // blank line for readability
+                System.out.println(); // blank line for readability
+            }
         }
     }
 
