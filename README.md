@@ -1,49 +1,86 @@
 # Java OOP Exercises
 
-These are study exercises from university coursework.  
-Solutions implemented by me as part of coursework.
+This repository contains simple Java exercises focused on basic object-oriented programming concepts.
 
-## Purpose
+The exercises were created as part of university coursework and are kept intentionally small and easy to read. The goal of this repository is to show clean beginner-level Java code, basic class design, and the ability to organize simple programming tasks in a clear GitHub project.
 
-This repository is intended for **learning and practice**.  
-Each exercise folder contains a short README with the original assignment. **Read the assignment first and try to solve it yourself**, then compare your approach with the provided Java solution. The Java source file in each folder is a simple reference implementation that satisfies the minimum requirements.
+## What This Project Shows
 
-## Contents
+- creating classes and objects
+- using constructors, getters, and setters
+- applying encapsulation with private fields
+- working with `ArrayList`
+- iterating through collections
+- printing simple program output to the console
 
-This repository contains simple object‑oriented programming exercises in Java.
+## Exercises
 
-1. **Exam** (folder: `exam-task`)  
-   - Classes: `Task`, `Exam`  
-   - Demonstrates encapsulation, constructors, getters, setters, and basic iteration.  
-   - Includes a `main` method that creates exam tasks and prints their details.
+### 1. Exam Task
 
-2. **Subject – Schedule** (folder: `subject-schedule`)  
-   - Classes: `Subject`, `Schedule`  
-   - Demonstrates use of objects in collections (`ArrayList`), iteration, encapsulation, and simple aggregation.  
-   - Includes a `main` method that creates a schedule with subjects and prints results.
+Folder: `exam-task`  
+Main file: `Exam.java`
 
-## How to Use
+This exercise models a programming exam.
 
-1. Open one exercise folder (`exam-task` or `subject-schedule`).  
-2. Read the exercise README to see the assignment.  
-3. Implement your own solution (you can create a new `.java` file).  
-4. Compare with the reference implementation provided in the folder.  
-5. Optionally, modify the input data in `main` to experiment further.
+It contains:
 
-## How to Run
+- `Task` class, representing one exam task
+- `Exam` class, representing an exam with multiple tasks
+- a `main` method with sample data
 
-1. Ensure you have Java installed (JDK 8 or higher recommended).
-2. In a terminal, navigate to the chosen exercise folder.
-3. Compile and run, for example:  
-   ```bash
-   # Exam
-   javac Exam.java
-   java Exam
-   ```
-   or
-   ```bash
-   # Subject – Schedule
-   javac Schedule.java
-   java Schedule
-   ```
-4. The program will display results in the console.
+The program creates several tasks, prints their details, and filters tasks by difficulty.
+
+Run it with:
+
+```bash
+cd exam-task
+javac Exam.java
+java Exam
+```
+
+### 2. Subject Schedule
+
+Folder: `subject-schedule`  
+Main file: `Schedule.java`
+
+This exercise models a study schedule.
+
+It contains:
+
+- `Subject` class, representing one study subject
+- `Schedule` class, representing a list of subjects
+- a `main` method with sample data
+
+The program calculates the total number of credit points, prints subject details, and finds subjects taught by a selected lecturer.
+
+Run it with:
+
+```bash
+cd subject-schedule
+javac Schedule.java
+java Schedule
+```
+
+## Project Structure
+
+```text
+java-oop-exercises/
+|-- exam-task/
+|   `-- Exam.java
+|-- subject-schedule/
+|   `-- Schedule.java
+|-- .gitignore
+|-- LICENSE
+`-- README.md
+```
+
+## Requirements
+
+- Java JDK 8 or newer
+- terminal or command prompt
+
+No external libraries, build tools, or frameworks are required.
+
+## Notes
+
+This is a study project, not a production application. The code is intentionally written in a simple single-file style for each exercise, so the main OOP ideas are easy to follow.
