@@ -1,6 +1,9 @@
 # Java OOP Exercises
 
-Two independent Java exercises covering the basics of object-oriented programming. In Exam, you use difficulty levels to pick out the harder tasks from a set of exam questions. In Subject Schedule, you add up the credits for a set of subjects and find which ones are taught by a given lecturer.
+Exam and Subject Schedule are two independent Java exercises covering the basics of object-oriented programming.
+
+1. Exam starts with a set of programming exam tasks. Each task has a difficulty level from 1 to 3. The program shows all tasks and lists the harder ones separately.
+2. Subject Schedule starts with a student’s list of subjects, such as Mathematics and Programming. Each subject has a lecturer and a number of credits. The program adds up the student’s credits and lists the subjects taught by a particular lecturer.
 
 ## Prerequisites
 
