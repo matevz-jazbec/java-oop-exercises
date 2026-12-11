@@ -1,16 +1,16 @@
 # Java OOP Exercises
 
-Two independent Java exercises in object-oriented programming. Each exercise includes the assignment, my solution, and instructions for running it.
+This repository contains two independent Java exercises covering the basics of object-oriented programming. The first exercise, Exam, models a programming exam. The second, Subject Schedule, models a study schedule. Each exercise includes the assignment, my solution, and instructions for running it.
 
 ## Prerequisites
 
-Java Development Kit (JDK) 8 or later. No additional libraries or build tools are required.
+Java Development Kit (JDK) 8 or later.
 
 ## Download the project
 
 On GitHub, click Code → Download ZIP and extract the ZIP file.
 
-## Exam
+## Exercise 1 – Exam
 
 ### Assignment
 
@@ -26,7 +26,7 @@ Model a programming exam and make it possible to list its more difficult tasks.
 
 ### Run the exam exercise
 
-Open a terminal in the extracted project folder. These commands enter `exam-task`, compile the source file, and run the program.
+Open a terminal in the extracted project folder. Run the following commands to enter `exam-task`, compile the source file, and start the program.
 
 ```bash
 cd exam-task
@@ -34,7 +34,7 @@ javac Exam.java
 java Exam
 ```
 
-## Subject Schedule
+## Exercise 2 – Subject Schedule
 
 ### Assignment
 
@@ -50,7 +50,7 @@ Model a study schedule so you can calculate its total credits and find the subje
 
 ### Run the schedule exercise
 
-Open a terminal in the extracted project folder. These commands enter `subject-schedule`, compile the source file, and run the program.
+Open a terminal in the extracted project folder. Run the following commands to enter `subject-schedule`, compile the source file, and start the program.
 
 ```bash
 cd subject-schedule
