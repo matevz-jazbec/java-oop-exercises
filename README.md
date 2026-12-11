@@ -31,7 +31,7 @@ Write a program that displays the tasks in an exam and shows the more difficult 
 
 Open a terminal in the extracted project folder. Run the following commands to enter `exam-task`, compile the source file, and start the program.
 
-```bash
+```
 cd exam-task
 javac Exam.java
 java Exam
@@ -55,7 +55,7 @@ Write a program that takes a set of subjects, totals their credits, and shows wh
 
 Open a terminal in the extracted project folder. Run the following commands to enter `subject-schedule`, compile the source file, and start the program.
 
-```bash
+```
 cd subject-schedule
 javac Schedule.java
 java Schedule
