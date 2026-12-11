@@ -4,10 +4,8 @@ This repository contains two independent Java exercises covering the basics of o
 
 ## Exercises
 
-| Exercise | Assignment | Java source |
-| --- | --- | --- |
-| [Exam](exam-task/README.md) | Keep track of exam tasks and show the more difficult ones. | [Exam.java](exam-task/Exam.java) |
-| [Subject Schedule](subject-schedule/README.md) | Add up the credits for a student’s subjects and find which subjects a lecturer teaches. | [Schedule.java](subject-schedule/Schedule.java) |
+- [Exam](exam-task/README.md) - Keep track of exam tasks and show the more difficult ones. ([Exam.java](exam-task/Exam.java))
+- [Subject Schedule](subject-schedule/README.md) - Add up the credits for a student’s subjects and find which subjects a lecturer teaches. ([Schedule.java](subject-schedule/Schedule.java))
 
 Each exercise includes the assignment and a sample output. I also included my Java solution and a short explanation of how it works.
 
