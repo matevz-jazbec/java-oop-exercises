@@ -41,3 +41,7 @@ On GitHub, click Code → Download ZIP and extract the ZIP file.
 ## Try it out
 
 Open the folder for the exercise you want to try. Its README has the instructions for running the program.
+
+## Note
+
+I used AI tools to help revise the code and documentation for this project.
