@@ -3,7 +3,7 @@
 Exam and Subject Schedule are two independent Java exercises covering the basics of object-oriented programming.
 
 1. Exam starts with a set of programming exam tasks. Each task has a difficulty level from 1 to 3. The program shows all tasks and lists the harder ones separately.
-2. Subject Schedule starts with a student’s list of subjects, such as Mathematics and Programming. Each subject has a lecturer and a number of credits. The program adds up the student’s credits and lists the subjects taught by a particular lecturer.
+2. Subject Schedule starts with a student’s list of subjects, such as Mathematics and Programming. Each subject has a lecturer and a number of credits. The program shows how many credits those subjects are worth in total and which ones a particular lecturer teaches.
 
 ## Prerequisites
 
@@ -25,7 +25,7 @@ Write a program that displays the tasks in an exam and shows the more difficult 
 
 ### My solution
 
-In [Exam.java](exam-task/Exam.java), `Task` stores the details of one question and checks its difficulty when the task is created. `Exam` works with the whole `ArrayList<Task>`. It goes through the list and prints the tasks at levels 2 and 3. Keeping that filter in `Exam` lets me change the sample tasks in `main` without changing the filtering code. The program shows the full list and then the two harder tasks from the sample.
+[Exam.java](exam-task/Exam.java) creates three sample tasks. Each `Task` keeps its own details, including its difficulty. After the program displays the full list, `Exam` goes through that same list and shows the tasks at levels 2 and 3. In the example, these are bubble sort (level 2) and the travelling salesman problem (level 3).
 
 ### Try it out
 
@@ -49,7 +49,7 @@ Write a program that takes a set of subjects, totals their credits, and shows wh
 
 ### My solution
 
-In [Schedule.java](subject-schedule/Schedule.java), `Subject` stores the details of one subject. `Schedule` keeps the subjects in an `ArrayList<Subject>` and uses the same list for both operations. One method adds up the credits, and the other compares lecturer names to find the matching subjects. I can change the sample subjects in `main` and reuse both methods. With the included data, the program prints a total of 18 credits and finds Programming for the lecturer in the example.
+[Schedule.java](subject-schedule/Schedule.java) uses three sample subjects. Mathematics is worth 6 credits, Programming is worth 8, and English is worth 4. Each `Subject` keeps its credits and lecturer together. `Schedule` adds the credits from the list to get 18 and uses the same list to find what a lecturer teaches. Looking up MSc. Kovac shows Programming.
 
 ### Try it out
 
